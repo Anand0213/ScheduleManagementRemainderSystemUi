@@ -1,0 +1,76 @@
+.App-header {
+  background-color: #283593;
+  color: #ccc;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky; 
+  top: 0;
+  z-index: 100; 
+}
+
+.header-title {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.nav-links {
+  list-style-type: none;
+  display: flex; 
+  gap: 15px; 
+  
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 5px;
+  background-color: #4a55a5;
+  transition: background-color 0.3s ease;
+}
+
+.nav-links a:hover {
+  background-color: #354085;
+  color: white;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%; 
+}
+
+.profile-menu {
+  display: flex;
+  align-items: center;
+}
+
+.profile-icon {
+  color: white;
+  cursor: pointer;
+  margin-left: 50px;
+}
+
+.dropdown-menu {
+  position: absolute;
+  color: black;
+  top: 50px; 
+  right: 0;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+  padding: 10px;
+  z-index: 1;
+}
+
+.dropdown-menu button {
+  background-color: transparent;
+  color: black;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
